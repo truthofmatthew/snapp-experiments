@@ -1,0 +1,41 @@
+{
+  "_note": "SAMPLE data only — every value here is fake, for illustrating the field structure the endpoint returns. No real customer data.",
+  "_finding": "Snappbox-04 — biker order-history returns customer PII the app UI never shows",
+  "_responseKey": "BIKER_ORDER_SUCCESS",
+  "orders": [
+    {
+      "orderId": "SAMPLE-ORDER-0001",
+      "customerName": "Sara M. (sample)",
+      "customerPhonenumber": "+98900XXXXXXX",
+      "customerRefId": "SAMPLE-REF-0001",
+      "payingPartyCustomerId": "SAMPLE-0001",
+      "deliveryFarePaymentType": "cod",
+      "isAddressMasked": false,
+      "bikerDeliveryFare": 85000,
+      "afterCommission": 72000,
+      "customerDeliveryFare": 95000,
+      "voucherCode": null,
+      "terminals": [
+        { "id": "SAMPLE-t1", "contactName": "Sample Store", "contactPhoneNumber": "+98900XXXXXXX", "address": "Sample pickup address, Tehran", "latitude": 35.7612, "longitude": 51.4231 },
+        { "id": "SAMPLE-t2", "contactName": "Sara M. (sample)", "contactPhoneNumber": "+98900XXXXXXX", "address": "Sample drop-off address, Tehran", "latitude": 35.7489, "longitude": 51.4100 }
+      ]
+    },
+    {
+      "orderId": "SAMPLE-ORDER-0002",
+      "customerName": "Reza K. (sample)",
+      "customerPhonenumber": "+98900XXXXXXX",
+      "customerRefId": "SAMPLE-REF-0002",
+      "payingPartyCustomerId": "SAMPLE-0002",
+      "deliveryFarePaymentType": "prepaid",
+      "isAddressMasked": false,
+      "bikerDeliveryFare": 70000,
+      "afterCommission": 59000,
+      "customerDeliveryFare": 80000,
+      "voucherCode": "SAMPLE-VCH",
+      "terminals": [
+        { "id": "SAMPLE-t3", "contactName": "Sample Store 2", "contactPhoneNumber": "+98900XXXXXXX", "address": "Sample pickup address 2, Tehran", "latitude": 35.7701, "longitude": 51.3900 },
+        { "id": "SAMPLE-t4", "contactName": "Reza K. (sample)", "contactPhoneNumber": "+98900XXXXXXX", "address": "Sample drop-off address 2, Tehran", "latitude": 35.7555, "longitude": 51.4005 }
+      ]
+    }
+  ]
+}

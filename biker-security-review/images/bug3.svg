@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" font-family="Vazirmatn">
+<rect width="1080" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1080" height="14" fill="#D85A30"/>
+<text x="1020" y="112" text-anchor="start" direction="rtl" font-size="43" font-weight="700" fill="#1a1a1a">یک اپ ناشناس حساب اسنپ راننده را می‌رباید</text>
+<text x="1020" y="168" text-anchor="start" direction="rtl" font-size="31" fill="#777777">بدون رمز، بدون هیچ هشداری</text>
+<rect x="590" y="330" width="400" height="260" rx="24" fill="#F3F1EC"/>
+<text x="790" y="440" text-anchor="middle" direction="rtl" font-size="32" font-weight="700" fill="#444441">یک اپ معمولی</text>
+<text x="790" y="490" text-anchor="middle" direction="rtl" font-size="28" fill="#5F5E5A">روی همان گوشی</text>
+<rect x="90" y="330" width="400" height="260" rx="24" fill="#FAECE7"/>
+<text x="290" y="440" text-anchor="middle" direction="rtl" font-size="32" font-weight="700" fill="#993C1D">حساب اسنپ شما</text>
+<text x="290" y="490" text-anchor="middle" direction="rtl" font-size="28" fill="#D85A30">حالا در دستِ مهاجم</text>
+<path d="M585 460 L505 460" stroke="#D85A30" stroke-width="6" fill="none"/>
+<path d="M525 445 L500 460 L525 475" stroke="#D85A30" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1020" y="730" text-anchor="start" direction="rtl" font-size="31" fill="#555555">سفارش‌ها، مدارک و درآمد شما به حساب مهاجم می‌رود</text>
+<text x="1020" y="777" text-anchor="start" direction="rtl" font-size="31" fill="#555555">و صفحه‌ی گوشی کاملاً عادی به نظر می‌رسد.</text>
+<text x="1020" y="1035" text-anchor="start" direction="rtl" font-size="24" fill="#aaaaaa">اسنپ‌باکس · یافته‌ی امنیتی ۳ از ۴</text>
+</svg>

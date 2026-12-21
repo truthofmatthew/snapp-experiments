@@ -1,0 +1,31 @@
+{
+  "_note": "SAMPLE data only — every value here is fake, for illustrating the exposed field structure. No real customer data.",
+  "_finding": "Snappbox-01 — customer phone number exposed in the pre-acceptance dispatch offer (MQTT)",
+  "_source": "biker_update/{bikerId}  (broker ssl://emqx.snapp-box.com:1882); offer 'data' field is Base64 -> GZIP -> JSON",
+  "decoded_offer": {
+    "orderId": "SAMPLE-ORDER-0001",
+    "cId": "SAMPLE-REF-0001",
+    "li": "SAMPLE-trk-0001",
+    "dfpt": "cod",
+    "bdf": 85000,
+    "drm": "<opaque/encrypted token — not readable>",
+    "terminals": [
+      {
+        "role": "pickup",
+        "contactName": "Sample Store",
+        "contactPhoneNumber": "+98900XXXXXXX",
+        "address": "Sample pickup address, Tehran",
+        "latitude": 35.7612,
+        "longitude": 51.4231
+      },
+      {
+        "role": "dropoff",
+        "contactName": "Sara M. (sample)",
+        "contactPhoneNumber": "+98900XXXXXXX",
+        "address": "Sample drop-off address, Tehran",
+        "latitude": 35.7489,
+        "longitude": 51.4100
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" font-family="Vazirmatn">
+<rect width="1080" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1080" height="14" fill="#BA7517"/>
+<text x="1020" y="112" text-anchor="start" direction="rtl" font-size="43" font-weight="700" fill="#1a1a1a">هر اپی می‌تواند پیامِ جعلیِ شبیه اسنپ نشان دهد</text>
+<text x="1020" y="168" text-anchor="start" direction="rtl" font-size="31" fill="#777777">تا شما را فریب دهد و روی چیزی بزنید</text>
+<rect x="300" y="300" width="480" height="430" rx="22" fill="#ffffff" stroke="#D3D1C7" stroke-width="2"/>
+<rect x="300" y="300" width="480" height="78" rx="22" fill="#2a78d6"/>
+<rect x="300" y="340" width="480" height="38" fill="#2a78d6"/>
+<text x="752" y="352" text-anchor="start" direction="rtl" font-size="30" font-weight="700" fill="#ffffff">اسنپ</text>
+<rect x="320" y="324" width="86" height="34" rx="17" fill="#ffffff"/>
+<text x="396" y="348" text-anchor="start" direction="rtl" font-size="22" font-weight="700" fill="#2a78d6">جعلی</text>
+<text x="752" y="452" text-anchor="start" direction="rtl" font-size="30" font-weight="700" fill="#1a1a1a">حساب شما نیاز به تأیید مجدد دارد</text>
+<text x="752" y="500" text-anchor="start" direction="rtl" font-size="24" fill="#5F5E5A">برای ادامه، اطلاعاتِ خود را تأیید کنید.</text>
+<rect x="340" y="600" width="400" height="66" rx="12" fill="#2a78d6"/>
+<text x="540" y="643" text-anchor="middle" direction="rtl" font-size="28" font-weight="700" fill="#ffffff">ورود به برنامه</text>
+<text x="1020" y="815" text-anchor="start" direction="rtl" font-size="31" fill="#555555">متن را مهاجم می‌نویسد، دقیقاً شبیه اپ واقعی است</text>
+<text x="1020" y="862" text-anchor="start" direction="rtl" font-size="31" fill="#555555">و پس از بستن، هیچ ردی باقی نمی‌گذارد.</text>
+<text x="1020" y="1035" text-anchor="start" direction="rtl" font-size="24" fill="#aaaaaa">اسنپ‌باکس · یافته‌ی امنیتی ۴ از ۴</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" font-family="Vazirmatn">
+<rect width="1080" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1080" height="14" fill="#D85A30"/>
+<text x="1020" y="112" text-anchor="start" direction="rtl" font-size="43" font-weight="700" fill="#1a1a1a">هر راننده نام، شماره و خانه‌ی شما را می‌بیند</text>
+<text x="1020" y="168" text-anchor="start" direction="rtl" font-size="31" fill="#777777">حتی مدت‌ها پس از پایانِ سفارش</text>
+<rect x="60" y="230" width="960" height="580" rx="28" fill="#F3F1EC"/>
+<text x="980" y="305" text-anchor="start" direction="rtl" font-size="27" font-weight="700" fill="#993C1D">با یک درخواست، ۲۰ سفارش آخر برمی‌گردد</text>
+<line x1="80" y1="338" x2="1000" y2="338" stroke="#D3D1C7" stroke-width="2"/>
+<text x="980" y="408" text-anchor="start" direction="rtl" font-size="34" fill="#1a1a1a">سارا م.</text>
+<text x="980" y="452" text-anchor="start" direction="rtl" font-size="28" fill="#D85A30">&#x202A;۰۹۱۲•••••۵۵&#x202C;   ·   موقعیت دقیق خانه روی نقشه</text>
+<text x="980" y="540" text-anchor="start" direction="rtl" font-size="34" fill="#1a1a1a">رضا ک.</text>
+<text x="980" y="584" text-anchor="start" direction="rtl" font-size="28" fill="#D85A30">&#x202A;۰۹۳۵•••••۰۲&#x202C;   ·   موقعیت دقیق خانه روی نقشه</text>
+<text x="980" y="672" text-anchor="start" direction="rtl" font-size="34" fill="#1a1a1a">لیلا ا.</text>
+<text x="980" y="716" text-anchor="start" direction="rtl" font-size="28" fill="#D85A30">&#x202A;۰۹۰۱•••••۸۷&#x202C;   ·   موقعیت دقیق خانه روی نقشه</text>
+<text x="1020" y="895" text-anchor="start" direction="rtl" font-size="31" fill="#555555">اپ هیچ‌کدام از این‌ها را نشان نمی‌دهد. سرور آن‌ها را</text>
+<text x="1020" y="942" text-anchor="start" direction="rtl" font-size="31" fill="#555555">تحویل می‌دهد، پس می‌شود جمع کرد و برای همیشه نگه داشت.</text>
+<text x="1020" y="1035" text-anchor="start" direction="rtl" font-size="24" fill="#aaaaaa">اسنپ‌باکس · یافته‌ی امنیتی ۲ از ۴</text>
+</svg>

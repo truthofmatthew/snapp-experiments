@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" font-family="Vazirmatn">
+<rect width="1080" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1080" height="14" fill="#D85A30"/>
+<text x="1020" y="115" text-anchor="start" direction="rtl" font-size="46" font-weight="700" fill="#1a1a1a">راننده‌ی نزدیکِ شما شماره‌تان را می‌بیند</text>
+<text x="1020" y="172" text-anchor="start" direction="rtl" font-size="31" fill="#777777">پیش از آنکه حتی سفارش‌تان را قبول کند</text>
+<rect x="60" y="250" width="960" height="470" rx="28" fill="#FAECE7"/>
+<text x="980" y="330" text-anchor="start" direction="rtl" font-size="28" font-weight="700" fill="#993C1D">چیزی که راننده به‌محضِ آنلاین‌شدن می‌بیند</text>
+<line x1="80" y1="362" x2="1000" y2="362" stroke="#F0997B" stroke-width="2"/>
+<text x="980" y="440" text-anchor="start" direction="rtl" font-size="36" fill="#1a1a1a">مشتری:  سارا م.</text>
+<text x="980" y="528" text-anchor="start" direction="rtl" font-size="40" font-weight="700" fill="#D85A30">شماره تماس:  &#x202A;۰۹۱۲•••••۵۵&#x202C;</text>
+<text x="980" y="616" text-anchor="start" direction="rtl" font-size="36" fill="#1a1a1a">آدرس مبدأ و مقصد</text>
+<text x="1020" y="815" text-anchor="start" direction="rtl" font-size="31" fill="#555555">یک راننده می‌تواند آنلاین بماند، شماره‌ی صدها مشتری را</text>
+<text x="1020" y="862" text-anchor="start" direction="rtl" font-size="31" fill="#555555">جمع کند و حتی یک سفارش هم نگیرد.</text>
+<text x="1020" y="1030" text-anchor="start" direction="rtl" font-size="24" fill="#aaaaaa">اسنپ‌باکس · یافته‌ی امنیتی ۱ از ۴</text>
+</svg>
