@@ -1,3 +1,7 @@
+> 📂 **See also: [`biker-security-review/`](biker-security-review/)** — a separate responsible-disclosure write-up (in Persian) of the Snappbox Biker app. Reported to Snapp's bug-bounty program and confirmed fixed. All sample values are fabricated.
+
+---
+
 <table>
   <tr>
     <td width="50%" valign="top">
