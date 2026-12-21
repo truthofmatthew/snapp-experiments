@@ -27,17 +27,29 @@
 گزارش کاملِ هر یافته در پوشه‌ی `submission/` است و نمونه‌های پاک‌سازی‌شده‌ی داده در پوشه‌ی `samples/`.
 
 ### ۱. افشای شماره‌ی مشتری پیش از قبولِ سفارش (High)
+
+<p align="center"><img src="images/bug1-fa.png" width="520" alt="اینفوگرافیک یافته ۱"></p>
+
 وقتی راننده **آنلاین** می‌شود، سرور پیش از آنکه راننده سفارشی را قبول کند، پیشنهادهای سفارش را روی MQTT (تاپیک `biker_update/{bikerId}`) می‌فرستد. در پیامِ رمزگشایی‌شده، `contactPhoneNumber` مشتری (به‌علاوه‌ی آدرس و مختصاتِ مبدأ/مقصد) از قبل وجود دارد. یک راننده می‌تواند آنلاین بماند، شماره‌ی مشتری‌های اطراف را در مقیاس بزرگ جمع کند و حتی یک سفارش هم نگیرد.
 - کانفیگِ بروکر از `GET /v1/biker/config` → `remote_config.mqttMessagingConfig` می‌آید (`brokerUrl ssl://emqx.snapp-box.com:1882`، `username` = شناسه‌ی راننده، `password` = یک JWT با `alg HS512`، `topics ["biker_update/{bikerId}"]`).
 - کدگذاریِ فیلدِ `data` در پیشنهاد: **Base64 → GZIP → JSON**.
 
 ### ۲. بازنویسی سشنِ ورود از طریق `SupportActivity` (Medium)
+
+<p align="center"><img src="images/bug2-fa.png" width="520" alt="اینفوگرافیک یافته ۲"></p>
+
 `com.snappbox.support.SupportActivity` با `exported="true"` و بدون هیچ permission/بررسیِ فراخوان تعریف شده است. در لحظه‌ی اجرا، شش مقدارِ Intent extra (`token`، `refreshToken`، `baseUrl`، `contentUrl`، `refreshUrl`، `bikerId`) را مستقیم در `AppPreferences` می‌نویسد. هر اپِ بدونِ دسترسیِ خاص می‌تواند سشنِ ذخیره‌شده‌ی راننده را بازنویسی کند (session fixation) یا WebViewِ پشتیبانی را به آدرسِ مهاجم ببرد. همان متد، مقادیرِ اعتبارِ hardcode‌شده (یک JWT و refresh token و آدرس staging) هم درون APK دارد که برای چرخش (rotate) علامت‌گذاری شده است.
 
 ### ۳. جعلِ رابط کاربری از طریق `OrderStatusChangeActivity` (Low–Medium)
+
+<p align="center"><img src="images/bug3-fa.png" width="520" alt="اینفوگرافیک یافته ۳"></p>
+
 `com.snappbox.biker.OrderStatusChangeActivity` با `exported="true"` و translucent و `noHistory` و `excludeFromRecents` تعریف شده و یک دیالوگِ برندِ اسنپ نشان می‌دهد که `title` آن عیناً از یک Intent extra می‌آید. هر اپی می‌تواند یک پیامِ به‌ظاهر رسمیِ اسنپ را روی هر صفحه‌ای نمایش دهد. چون برنامه clickjacking/مهندسی اجتماعی را خارج از دامنه می‌داند، به‌عنوان یک مشکلِ کامپوننتِ export‌شده گزارش شده و تعیینِ شدت به اسنپ واگذار شده است.
 
 ### ۴. بازگشتِ اطلاعاتِ مشتری در تاریخچه‌ی سفارش (High) — دامنه نامشخص
+
+<p align="center"><img src="images/bug4-fa.png" width="520" alt="اینفوگرافیک یافته ۴"></p>
+
 اندپوینتِ تاریخچه‌ی سفارشِ راننده (کلیدِ پاسخ `BIKER_ORDER_SUCCESS`) حدود ۲۰ سفارشِ آخر را در یک JSON برمی‌گرداند که در هر سفارش شامل `customerName`، `customerPhonenumber`، `customerRefId` (شبهِ متوالی → احتمالِ enumeration)، `deliveryFarePaymentType` (نقدی/پیش‌پرداخت)، `isAddressMasked: false`، تفکیکِ کرایه، و `terminals[]` با `latitude`/`longitude`ِ دقیق، `address` کامل، `contactName` و `contactPhoneNumber` است. رابط کاربریِ اپ هیچ‌کدامِ این‌ها را برای سفارش‌های تکمیل‌شده نشان نمی‌دهد.
 - **نکته‌ی دامنه (نامشخص):** داده‌ای که این مورد را اثبات کرد روی **`api.snapp-box.ir`** گرفته شده بود که **خارج از دامنه** است. baseUrlِ کانفیگِ زنده‌ی اپ، `api.snapp.site`ِ داخلِ دامنه است، اما replayِ مستقیم به `api.snapp.site` پاسخِ `401` داد و گرفتنِ ترافیکِ زنده کامل نشد؛ بنابراین هاستی که این اندپوینت را برای اپِ فعلی سرو می‌کند مستقلاً تأیید نشد. این نکته برای داوریِ اسنپ در گزارش باقی مانده است.
 - سرنخِ enumeration: شناسه‌ی سفارش و `customerRefId` شبهِ متوالی‌اند؛ تأییدِ امنِ IDOR نیازمندِ **حسابِ دومی است که خودِ پژوهشگر مالکِ آن باشد** (انجام نشد؛ استفاده از حسابِ قرضی یعنی دسترسی به داده‌ی یک کاربر واقعی، خارج از RoE).
